@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ON_OFF</string>
+    <string name="toggle_image_description">on off</string>
+    <string name="button_toggle_text">ON_OFF</string>
+</resources>
